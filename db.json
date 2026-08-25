@@ -1,0 +1,29 @@
+{
+  "cars": [
+    {
+      "id": "1",
+      "name": "Fusca",
+      "brand": "Volkswagen",
+      "year": "1974"
+    },
+    {
+      "id": "2",
+      "name": "Opala",
+      "brand": "Chevrolet",
+      "year": "1978"
+    },
+    {
+      "name": "Chevete",
+      "brand": "Chevrolet",
+      "year": "1990",
+      "id": "vB5-0xkPwko"
+    },
+    {
+      "name": "ab",
+      "brand": "asd456",
+      "year": "fd",
+      "id": "09rNLtknJEE"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
